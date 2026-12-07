@@ -1,26 +1,16 @@
-# Resources
+# 资源分享中心
 
-通过 GitHub Releases 管理的文件资源库，配合 OpenList 进行资源展示与下载。
+本站提供各类游戏、影音媒体、软件工具及其他文件资源的分享与下载。
 
-## 使用规则
+## 下载说明
 
-- 每份独立资源对应一个 Release。
-- Release 的 Tag 对应 OpenList 中的资源目录名称。
-- Release 的 Title 与 Description 用于记录资源名称与简介。
-- 每个 Release 额外附带一份 `README.md`，用于在 OpenList 中展示资源说明。
-- 大文件在发布前于本地完成分卷压缩。
-- 资源文件仅通过 GitHub Releases 上传，不使用 Git Push，也不使用 Git LFS。
+- 无需注册或登录，直接使用浏览器即可下载。
+- 进入对应的资源目录，查看资源简介并选择需要下载的文件。
+- 大型资源采用分卷压缩，请下载全部分卷后，使用 7-Zip 或 WinRAR 解压第一个分卷。
+- 建议使用电脑下载大型文件，并确保有足够的磁盘空间。
 
-## 资源入口
+## 温馨提示
 
-资源全部存放在 Releases 页面：
+本站采用 GitHub 存储及镜像加速技术。如果遇到下载速度缓慢或下载失败，请稍后重试。
 
-https://github.com/luluyayawawa123/Resources/releases
-
-## 发布流程
-
-1. 在本地准备资源文件，大文件按需分卷压缩。
-2. 编写该资源的 `README.md`。
-3. 创建 Release：Tag 使用资源目录名，Title 使用资源名称。
-4. 将全部文件作为 Release 附件上传。
-5. 在 OpenList 中刷新对应目录即可看到更新。
+资源将不定期更新。
